@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lardan AI | AI-Assisted Performance Advertising</title>
+<meta name="description" content="Lardan AI runs paid acquisition for affiliate offers and direct-response brands, using AI-assisted creative testing, bidding and reporting on search, social and native.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#faf8f3;--ink:#1a1733;--indigo:#2b2a6e;--coral:#ff6b4a;--sun:#ffc857;--muted:#5d5b78;--line:#e6e2d8;--card:#ffffff;--dark:#161430}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+h1,h2,h3,.logo{font-family:'Syne',sans-serif}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1140px,100% - 32px);margin:0 auto}
+header{position:sticky;top:0;z-index:40;background:rgba(250,248,243,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{font-weight:800;font-size:21px;letter-spacing:-.5px;display:flex;align-items:center;gap:10px}
+.logo b{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--indigo);color:#fff;font-size:15px}
+.logo b::after{content:"";position:absolute;width:12px;height:12px;border-radius:50%;background:var(--coral);transform:translate(12px,-12px)}
+.links{display:flex;gap:28px;font-size:15px;font-weight:500;color:var(--muted)}
+.links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border-radius:999px;font-weight:600;font-size:15px;border:2px solid transparent;cursor:pointer;transition:.2s}
+.btn-dark{background:var(--indigo);color:#fff}
+.btn-dark:hover{background:#1f1e56;transform:translateY(-1px)}
+.btn-out{border-color:var(--ink);color:var(--ink)}
+.btn-out:hover{background:var(--ink);color:#fff}
+.btn-coral{background:var(--coral);color:#fff}
+.btn-coral:hover{background:#f0573a}
+.hero{padding:96px 0 72px;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--indigo)}
+.kicker::before{content:"";width:28px;height:2px;background:var(--coral)}
+h1{font-size:clamp(40px,5.6vw,66px);line-height:1.02;letter-spacing:-2px;font-weight:800;margin:20px 0 22px}
+h1 mark{background:linear-gradient(transparent 55%,var(--sun) 55%);color:inherit;padding:0 4px}
+.lead{font-size:19px;color:var(--muted);max-width:520px;margin-bottom:32px}
+.actions{display:flex;gap:14px;flex-wrap:wrap}
+.hero-art{position:relative;height:520px}
+.blob{position:absolute;border-radius:50%;filter:blur(2px)}
+.b1{width:360px;height:360px;background:var(--indigo);right:40px;top:40px}
+.b2{width:200px;height:200px;background:var(--coral);left:30px;bottom:60px}
+.b3{width:120px;height:120px;background:var(--sun);right:0;bottom:20px}
+.panel{position:absolute;background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 20px;box-shadow:0 20px 50px rgba(26,23,51,.12);font-size:14px}
+.p1{left:0;top:30px;width:270px}
+.p2{right:0;top:230px;width:290px}
+.p3{left:60px;bottom:0;width:300px}
+.panel .t{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:8px;font-weight:600}
+.panel .big{font-family:'Syne',sans-serif;font-size:22px;font-weight:700}
+.panel ul{list-style:none;margin-top:8px}
+.panel li{display:flex;justify-content:space-between;padding:6px 0;border-top:1px dashed var(--line)}
+.panel li i{font-style:normal;font-weight:600;color:var(--indigo)}
+.strip{background:var(--dark);color:#fff;padding:22px 0}
+.strip .wrap{display:flex;gap:16px 44px;flex-wrap:wrap;justify-content:center;font-size:14px;font-weight:500}
+.strip span{display:flex;align-items:center;gap:10px}
+.strip span::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--coral)}
+section{padding:92px 0}
+.sec-head{max-width:720px;margin-bottom:52px}
+.sec-head h2{font-size:clamp(30px,4vw,44px);letter-spacing:-1.2px;line-height:1.08;font-weight:800;margin:12px 0 14px}
+.sec-head p{font-size:17px;color:var(--muted)}
+.grid{display:grid;gap:22px}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:30px;transition:.2s;position:relative;overflow:hidden}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(26,23,51,.08)}
+.card .ic{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;font-size:22px;margin-bottom:20px;background:#efeefb;color:var(--indigo)}
+.card h3{font-size:20px;font-weight:700;letter-spacing:-.4px;margin-bottom:10px}
+.card p{color:var(--muted);font-size:15px}
+.card .ai{position:absolute;top:18px;right:18px;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--coral);background:#fff0ec;padding:4px 9px;border-radius:999px}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative}
+.timeline::before{content:"";position:absolute;left:0;right:0;top:26px;height:2px;background:var(--line)}
+.tl{padding:0 22px 0 0;position:relative}
+.tl .dot{width:54px;height:54px;border-radius:50%;background:var(--bg);border:2px solid var(--indigo);display:grid;place-items:center;font-family:'Syne',sans-serif;font-weight:800;color:var(--indigo);position:relative;z-index:1;margin-bottom:22px}
+.tl:nth-child(2) .dot{background:var(--indigo);color:#fff}
+.tl h3{font-size:18px;font-weight:700;margin-bottom:8px}
+.tl p{color:var(--muted);font-size:14px}
+.tl .d{margin-top:14px;font-size:13px;padding:10px 12px;background:#efeefb;border-radius:10px;color:var(--indigo);font-weight:500}
+.chan{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.chan div{border:1px solid var(--line);background:#fff;border-radius:14px;padding:22px 14px;text-align:center;font-weight:600;font-size:15px}
+.chan small{display:block;color:var(--muted);font-weight:400;font-size:12px;margin-top:4px}
+.plan{display:flex;flex-direction:column;border-radius:20px}
+.plan.hl{background:var(--dark);color:#fff;border-color:var(--dark)}
+.plan.hl p,.plan.hl .fit,.plan.hl li{color:#c9c7e0}
+.plan .fit{font-size:13px;color:var(--muted);margin-bottom:18px;font-weight:500}
+.plan ul{list-style:none;flex:1;margin:0 0 24px}
+.plan li{padding:9px 0;border-top:1px solid var(--line);font-size:14px;display:flex;gap:10px;color:var(--ink)}
+.plan.hl li{border-color:rgba(255,255,255,.12)}
+.plan li::before{content:"✦";color:var(--coral)}
+.plan .pr{font-size:14px;margin-bottom:18px}
+.plan .pr b{font-weight:700}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 24px;margin-bottom:12px}
+.faq summary{cursor:pointer;font-weight:600;font-size:16px;list-style:none;display:flex;justify-content:space-between;gap:16px;font-family:'Syne',sans-serif}
+.faq summary::after{content:"+";color:var(--coral);font-size:22px;line-height:1}
+.faq details[open] summary::after{content:"−"}
+.faq p{color:var(--muted);margin-top:10px;font-size:15px}
+.contact{background:var(--dark);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.contact h2{font-size:clamp(30px,4vw,44px);letter-spacing:-1.2px;line-height:1.08;font-weight:800;margin:12px 0 14px}
+.contact p{color:#c9c7e0;font-size:17px}
+.contact .kicker{color:var(--sun)}
+.clist{list-style:none;margin-top:28px}
+.clist li{padding:14px 0;border-top:1px solid rgba(255,255,255,.12);display:flex;gap:16px;font-size:15px}
+.clist span{color:var(--sun);font-weight:600;min-width:90px}
+form{background:#fff;color:var(--ink);border-radius:20px;padding:30px}
+label{display:block;font-size:13px;font-weight:600;color:var(--muted);margin-bottom:6px}
+input,select,textarea{width:100%;padding:13px 14px;border-radius:10px;border:1px solid var(--line);background:#fbfaf7;font:inherit;font-size:15px;margin-bottom:16px;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--indigo)}
+textarea{min-height:110px;resize:vertical}
+footer{padding:36px 0;font-size:14px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+.disc{font-size:12px;max-width:720px;margin-top:8px;color:#8a88a3}
+@media (max-width:960px){.hero .wrap,.contact .wrap{grid-template-columns:1fr}.hero-art{height:420px}.g3{grid-template-columns:1fr 1fr}.timeline{grid-template-columns:1fr 1fr;row-gap:36px}.timeline::before{display:none}.chan{grid-template-columns:repeat(3,1fr)}.links{display:none}}
+@media (max-width:600px){.g3,.g2,.timeline{grid-template-columns:1fr}.chan{grid-template-columns:1fr 1fr}.hero{padding:56px 0 40px}.hero-art{height:380px}.p2{top:200px}section{padding:64px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a href="#" class="logo"><b>L</b>Lardan AI</a>
+  <div class="links"><a href="#services">Services</a><a href="#process">Process</a><a href="#channels">Channels</a><a href="#engagement">Engagement</a><a href="#faq">FAQ</a></div>
+  <a href="#contact" class="btn btn-dark">Talk to us</a>
+</nav></div></header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <div class="kicker">AI-assisted performance advertising</div>
+    <h1>Smarter paid traffic for <mark>offers that convert</mark></h1>
+    <p class="lead">Lardan AI combines experienced media buyers with AI tooling for creative testing, bid management and reporting. We run campaigns for affiliate offers and direct-response brands on search, social and native.</p>
+    <div class="actions"><a href="#contact" class="btn btn-coral">Send us your offer</a><a href="#process" class="btn btn-out">How we work</a></div>
+  </div>
+  <div class="hero-art" aria-hidden="true">
+    <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+    <div class="panel p1"><div class="t">Creative round 03</div><div class="big">12 variants → 2 winners</div><ul><li>Hook: problem-first <i>kept</i></li><li>Hook: testimonial <i>kept</i></li><li>Hook: price-led <i>paused</i></li></ul></div>
+    <div class="panel p2"><div class="t">Bid guardrails</div><div class="big">Target CPA · on track</div><ul><li>Search · US <i>scaling</i></li><li>Meta · UK <i>testing</i></li><li>Native · DE <i>paused</i></li></ul></div>
+    <div class="panel p3"><div class="t">Reporting</div><div class="big">Weekly reconciliation</div><ul><li>Platform vs network <i>matched</i></li><li>Next review <i>Monday</i></li></ul></div>
+  </div>
+</div></section>
+
+<div class="strip"><div class="wrap"><span>Offer analysis</span><span>Media buying</span><span>AI creative testing</span><span>Tracking &amp; attribution</span><span>Policy compliance</span><span>Weekly reporting</span></div></div>
+
+<section id="services"><div class="wrap">
+  <div class="sec-head"><div class="kicker">Services</div><h2>Human judgement, AI speed</h2><p>Strategy and accountability stay with people. AI handles the volume: variants, bid adjustments and data checks that used to eat the week.</p></div>
+  <div class="grid g3">
+    <div class="card"><div class="ic">◎</div><h3>Offer &amp; market fit</h3><p>Payout, landing page, geo and policy review before spend, so the campaign starts on a model that can work.</p></div>
+    <div class="card"><span class="ai">AI</span><div class="ic">✎</div><h3>Creative testing</h3><p>Angles, scripts and statics generated in volume, filtered by our team, then tested in structured rounds with clear kill rules.</p></div>
+    <div class="card"><div class="ic">⌕</div><h3>Search &amp; YouTube</h3><p>Intent campaigns on Google and Microsoft Ads: structure, negatives, bidding strategy and video placements built for conversions.</p></div>
+    <div class="card"><div class="ic">◫</div><h3>Social &amp; native</h3><p>Meta, TikTok and native networks for offers that need discovery rather than intent.</p></div>
+    <div class="card"><span class="ai">AI</span><div class="ic">⟁</div><h3>Bidding &amp; budget pacing</h3><p>Rules and scripts that move budget toward what is working every few hours, within limits our buyers set.</p></div>
+    <div class="card"><div class="ic">⛨</div><h3>Tracking &amp; compliance</h3><p>Server-side tracking, postbacks to your network, policy checks on every ad and landing page before launch.</p></div>
+  </div>
+</div></section>
+
+<section id="process" class="alt"><div class="wrap">
+  <div class="sec-head"><div class="kicker">Process</div><h2>Four steps from brief to scale</h2><p>Each step ends with something you can read, question and sign off.</p></div>
+  <div class="timeline">
+    <div class="tl"><div class="dot">1</div><h3>Discovery</h3><p>Offer, margins, geos, restrictions and what has been tried before.</p><div class="d">Deliverable: campaign brief</div></div>
+    <div class="tl"><div class="dot">2</div><h3>Build</h3><p>Accounts, tracking, landing pages and the first creative set, checked end to end.</p><div class="d">Deliverable: launch checklist</div></div>
+    <div class="tl"><div class="dot">3</div><h3>Test</h3><p>Rounds across angles, audiences and placements with fixed budgets.</p><div class="d">Deliverable: test report</div></div>
+    <div class="tl"><div class="dot">4</div><h3>Scale</h3><p>Winners get budget, new geos and formats while we protect margin and account health.</p><div class="d">Deliverable: weekly report</div></div>
+  </div>
+</div></section>
+
+<section id="channels"><div class="wrap">
+  <div class="sec-head"><div class="kicker">Channels &amp; verticals</div><h2>Where we buy and what we run</h2></div>
+  <div class="chan">
+    <div>Google Search<small>Microsoft Ads</small></div><div>YouTube<small>in-stream, Shorts</small></div><div>Meta<small>Facebook, Instagram</small></div><div>TikTok<small>Spark, in-feed</small></div><div>Native<small>Taboola, Outbrain</small></div><div>Display<small>programmatic</small></div>
+  </div>
+  <div class="chan" style="margin-top:14px">
+    <div>E-commerce</div><div>Finance leads</div><div>SaaS &amp; apps</div><div>Home services</div><div>Education</div><div>Wellness<small>policy-safe only</small></div>
+  </div>
+</div></section>
+
+<section id="engagement" class="alt"><div class="wrap">
+  <div class="sec-head"><div class="kicker">Engagement</div><h2>Three ways to work with us</h2><p>Terms are quoted to your offer, spend level and channels. No generic price list.</p></div>
+  <div class="grid g3">
+    <div class="card plan"><h3>Managed buying</h3><div class="fit">For brands and offer owners with their own budget</div><ul><li>Campaigns in your accounts or ours</li><li>Creative, tracking and reporting included</li><li>Fee tied to spend or performance</li></ul><div class="pr">Pricing: <b>quoted to your offer</b></div><a href="#contact" class="btn btn-out">Discuss</a></div>
+    <div class="card plan hl"><h3>Performance partnership</h3><div class="fit">For networks and advertisers paying per result</div><ul><li>We fund the media, you pay per lead or sale</li><li>Agreed caps, geos and quality rules</li><li>Postback-verified conversions</li></ul><div class="pr">Pricing: <b>per approved conversion</b></div><a href="#contact" class="btn btn-coral">Discuss</a></div>
+    <div class="card plan"><h3>Advisory &amp; setup</h3><div class="fit">For in-house teams that want structure</div><ul><li>Account and tracking audit</li><li>Testing plan and AI tooling setup</li><li>Monthly review calls</li></ul><div class="pr">Pricing: <b>project-based</b></div><a href="#contact" class="btn btn-out">Discuss</a></div>
+  </div>
+</div></section>
+
+<section id="faq" class="faq"><div class="wrap" style="max-width:820px">
+  <div class="sec-head"><div class="kicker">FAQ</div><h2>Common questions</h2></div>
+  <details open><summary>What does "AI-assisted" actually mean here?</summary><p>AI drafts creative variants, flags anomalies in the data and applies bid rules our buyers define. Strategy, approvals and client communication are done by people.</p></details>
+  <details><summary>Do you work with affiliate networks?</summary><p>Yes. We run network offers on a performance basis and also manage paid media directly for brands.</p></details>
+  <details><summary>Whose ad accounts are used?</summary><p>For managed buying we usually work inside your accounts so you keep the history. For performance partnerships we run our own.</p></details>
+  <details><summary>How is tracking handled?</summary><p>Server-to-server postbacks to your network or CRM, platform conversion APIs and a shared dashboard, reconciled weekly.</p></details>
+  <details><summary>Which offers do you refuse?</summary><p>Anything outside platform policy or local law: misleading health claims, unlicensed financial products, adult content, gambling in restricted geos.</p></details>
+  <details><summary>Is there a minimum commitment?</summary><p>We agree a testing window up front so there is enough data to decide. After that, month to month.</p></details>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <div><div class="kicker">Contact</div><h2>Send us your offer</h2><p>Share the basics and we will reply with a channel recommendation and the terms we can offer.</p>
+    <ul class="clist"><li><span>Email</span>contact@lardanai.pro</li><li><span>Telegram</span>@lardanai</li><li><span>WhatsApp</span>Available on request</li><li><span>Company</span>Lardan AI</li></ul></div>
+  <form action="mailto:contact@lardanai.pro" method="post" enctype="text/plain">
+    <label for="n">Name</label><input id="n" name="name" placeholder="Your name" required>
+    <label for="e">Email</label><input id="e" name="email" type="email" placeholder="you@company.com" required>
+    <label for="o">Offer or product</label><input id="o" name="offer" placeholder="Vertical, geo, payout model">
+    <label for="m">Engagement</label><select id="m" name="engagement"><option>Managed buying</option><option>Performance partnership</option><option>Advisory &amp; setup</option><option>Not sure yet</option></select>
+    <label for="d">Details</label><textarea id="d" name="message" placeholder="Channels tried, budgets, tracking in place, timeline"></textarea>
+    <button type="submit" class="btn btn-dark" style="width:100%;justify-content:center">Send</button>
+  </form>
+</div></section>
+
+<footer><div class="wrap">
+  <div><strong style="color:var(--ink)">Lardan AI</strong> · © 2026 All rights reserved.<p class="disc">Google, YouTube, Meta, TikTok and Microsoft are trademarks of their respective owners. Lardan AI is an independent advertising service provider and is not affiliated with or endorsed by any platform.</p></div>
+  <div class="links"><a href="#services">Services</a><a href="#engagement">Engagement</a><a href="#contact">Contact</a></div>
+</div></footer>
+</body>
+</html>
